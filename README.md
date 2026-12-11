@@ -19,7 +19,8 @@
   🔭 I’m currently working to <strong>develop strong fundamentals in DSA &amp; Competitive Programming</strong><br/><br/>
   🌱 I’m currently learning <strong>Rust, JavaScript, TypeScript</strong><br/><br/>
   💬 Ask me about <strong>C++, DSA, Web Dev, or anything!</strong><br/><br/>
-  ⚡ Fun fact: <strong>I am an astrophile. I am always open for a conversation about space or working on a cosmos related project 🌌.</strong>
+  ⚡ Fun fact: <strong>I am an astrophile — always open for a conversation about space<br/>
+  or working on a cosmos-related project 🌌.</strong>
 </p>
 
 <br/>
