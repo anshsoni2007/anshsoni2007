@@ -1,6 +1,6 @@
 <!-- Centered Heading with Typing Animation -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=36&pause=1000&color=58A6FF&center=true&vCenter=true&width=560&lines=Hi%2C+There%F0%9F%98%80;I+am+Ansh+Soni" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1000&color=58A6FF&center=true&vCenter=true&width=820&lines=Hello%20%7C%20%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87%20%7C%20%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A4%83%20%7C%20Bonjour%20%7C%20Hola%20%7C%20%E4%BD%A0%E5%A5%BD%20%7C%20%D0%9F%D1%80%D0%B8%D0%B2%D0%B5%D1%82%20%F0%9F%98%80;I%20am%20Ansh%20Soni" alt="Typing SVG" />
 </div>
 
 ---
