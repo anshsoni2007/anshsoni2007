@@ -1,26 +1,28 @@
 <!-- Centered Heading with Typing Animation -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=32&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&lines=Hi%2C+There%F0%9F%98%80;I+am+Ansh+Soni" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=36&pause=1000&color=58A6FF&center=true&vCenter=true&width=560&lines=Hi%2C+There%F0%9F%98%80;I+am+Ansh+Soni" alt="Typing SVG" />
 </div>
 
 ---
 
 <!-- About Me Section -->
-<p align="center">
-  <strong>A passionate developer &amp;enthusiastic programmer from India 🇮🇳</strong>
-</p>
+<h3 align="center">A passionate developer &amp; enthusiastic programmer from India 🇮🇳</h3>
 
 <p align="center">
   <!-- Write a short intro about yourself here -->
   <em>I love building full stack web apps, exploring new technologies. I am always open to learn more and work on cool stuff.</em>
 </p>
 
+<br/>
+
 <p align="center">
-  🔭 I’m currently working to <strong> develop strong fundamentals in DSA & Competitive Programming<br/>
-  🌱 I’m currently learning <strong> Rust, JavaScript, Typescript </strong><br/>
-  💬 Ask me about <strong>C++, DSA, Web Dev, or anything!</strong><br/>
-  ⚡ Fun fact: <strong> I am an astrophile. I am always open for a conversation about space or working on a cosmos related project🌌. </strong>
+  🔭 I’m currently working to <strong>develop strong fundamentals in DSA &amp; Competitive Programming</strong><br/><br/>
+  🌱 I’m currently learning <strong>Rust, JavaScript, TypeScript</strong><br/><br/>
+  💬 Ask me about <strong>C++, DSA, Web Dev, or anything!</strong><br/><br/>
+  ⚡ Fun fact: <strong>I am an astrophile. I am always open for a conversation about space or working on a cosmos related project 🌌.</strong>
 </p>
+
+<br/>
 
 <!-- Social Badges -->
 <p align="center">
@@ -55,8 +57,8 @@
 <h3 align="center">📊 GitHub Stats</h3>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=anshsoni2007&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9" alt="anshsoni2007's GitHub Stats" height="175" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=anshsoni2007&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" alt="Top Languages" height="175" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=anshsoni2007&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9" alt="anshsoni2007's GitHub Stats" height="175" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=anshsoni2007&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" alt="Top Languages" height="175" />
 </p>
 
 ---
