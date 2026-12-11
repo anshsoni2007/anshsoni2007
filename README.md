@@ -18,7 +18,6 @@
 <p align="center">
   🔭 I’m currently working to <strong>develop strong fundamentals in DSA &amp; Competitive Programming</strong><br/><br/>
   🌱 I’m currently learning <strong>Rust, JavaScript, TypeScript</strong><br/><br/>
-  💬 Ask me about <strong>C++, DSA, Web Dev, or anything!</strong><br/><br/>
   ⚡ Fun fact: <strong>I am an astrophile — always open for a conversation about space<br/>
   or working on a cosmos-related project 🌌.</strong>
 </p>
@@ -48,7 +47,7 @@
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=cpp,c,python,js,ts,html,css,react,nodejs,mongodb,mysql,git,github,vscode,linux&theme=dark&perline=8" alt="Tech Stack" />
+    <img src="https://skillicons.dev/icons?i=cpp,c,python,js,ts,html,css,react,nodejs,postgres,mysql,git,github,vscode,linux&theme=dark&perline=8" alt="Tech Stack" />
   </a>
 </p>
 
